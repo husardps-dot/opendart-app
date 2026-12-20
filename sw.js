@@ -1,7 +1,7 @@
 // Dart – service worker: keeps the whole app available offline.
-const CACHE = 'dsdev-v1';
+const CACHE = 'dsdev-v2';
 const FILES = [
-  './', './index.html', './fonts/fonts.css', './manifest.webmanifest',
+  './', './index.html', './fonts/fonts.css', './vendor/supabase.js', './manifest.webmanifest',
   './icons/logo.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
   './fonts/space-grotesk-latin-400-normal.woff2', './fonts/space-grotesk-latin-ext-400-normal.woff2', './fonts/space-grotesk-latin-500-normal.woff2', './fonts/space-grotesk-latin-ext-500-normal.woff2', './fonts/space-grotesk-latin-700-normal.woff2', './fonts/space-grotesk-latin-ext-700-normal.woff2',
   
